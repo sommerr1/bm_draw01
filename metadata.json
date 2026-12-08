@@ -1,0 +1,6 @@
+{
+  "name": "Базис-Компоновщик",
+  "description": "Веб-конструктор сборочных чертежей из DXF в векторный PDF для мебельных конструкторов.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Базис-Компоновщик — DXF в PDF (FastAPI + Konva.js)</title>
+    <link rel="stylesheet" href="/static/style.css" />
+    <script src="https://unpkg.com/konva@9.3.15/konva.min.js"></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">Базис-Компоновщик</div>
+      <div class="topbar-actions">
+        <button id="btnAddA4" class="btn-secondary">+ Лист A4</button>
+        <button id="btnAddA3" class="btn-secondary">+ Лист A3</button>
+        <button id="btnExportPdf" class="btn-primary">Запечь в PDF</button>
+      </div>
+    </header>
+
+    <main class="workspace">
+      <aside class="sidebar">
+        <div class="sidebar-header">
+          <h2>Склад блоков</h2>
+          <label class="upload-btn">
+            Загрузить .dxf
+            <input id="dxfInput" type="file" accept=".dxf" hidden />
+          </label>
+        </div>
+        <div id="statusBox" class="status-box hidden"></div>
+        <div id="blocksList" class="blocks-list">
+          <p class="empty-hint">Загрузите .dxf файл из Базис-Мебельщика для автоматической нарезки на эскизы и таблицы.</p>
+        </div>
+      </aside>
+
+      <section id="sheetsContainer" class="sheets-area"></section>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
